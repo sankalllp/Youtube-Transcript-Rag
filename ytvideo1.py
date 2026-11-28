@@ -217,11 +217,11 @@ def get_answer(video_id, question):
     # Display Retrieved Chunks & Scores
     # ==========================================
 
-    print("\n========== RETRIEVED CHUNKS & SCORES ==========")
+    # print("\n========== RETRIEVED CHUNKS & SCORES ==========")
 
-    for i, (doc, score) in enumerate(result):
-        print(f"\nChunk {i+1}")
-        print(f"Distance Score: {score}")
-        print(doc.page_content)
+    # for i, (doc, score) in enumerate(result):
+    #     print(f"\nChunk {i+1}")
+    #     print(f"Distance Score: {score}")
+    #     print(doc.page_content)
 
     return final_ans, result
