@@ -219,7 +219,7 @@ def use_example(text):
 # 4. Connect to your RAG code (ytvideo1.py)
 # ------------------------------------------------------------------
 try:
-    from ytvideo1 import get_answer  # loads your .env file too
+    from rag_pipeline import get_answer  # loads your .env file too
 except Exception as err:
     notice("error", f"Could not load ytvideo1.py: {err}")
     notice("info", "Make sure app.py and ytvideo1.py are in the same folder and all packages are installed.")
